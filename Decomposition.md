@@ -1,2 +1,2 @@
 # PCA
-* LDA
+# LDA
